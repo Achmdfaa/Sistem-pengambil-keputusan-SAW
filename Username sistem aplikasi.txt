@@ -1,0 +1,13 @@
+Login Admin sistem Pengambil keputusan PPDB MAN 13 Jakarta
+
+localhost/SPK/Admin/login.php
+Login Sebagai Admin
+Username : Admin
+Password : 1234
+
+Login Sebagai Kepala
+Username : Kepala
+Password : 1234
+
+localhost/SPK
+Halaman Utama
